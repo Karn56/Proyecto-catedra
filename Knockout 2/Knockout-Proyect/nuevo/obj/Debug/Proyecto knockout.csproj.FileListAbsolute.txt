@@ -1,0 +1,71 @@
+C:\Users\Caceres\OneDrive\Escritorio\Proyecto knockout\knockout\bin\Debug\Proyecto knockout.exe.config
+C:\Users\Caceres\OneDrive\Escritorio\Proyecto knockout\knockout\bin\Debug\Proyecto knockout.exe
+C:\Users\Caceres\OneDrive\Escritorio\Proyecto knockout\knockout\bin\Debug\Proyecto knockout.pdb
+C:\Users\Caceres\OneDrive\Escritorio\Proyecto knockout\knockout\obj\Debug\Proyecto knockout.csproj.AssemblyReference.cache
+C:\Users\Caceres\OneDrive\Escritorio\Proyecto knockout\knockout\obj\Debug\Proyecto_knockout.Form1.resources
+C:\Users\Caceres\OneDrive\Escritorio\Proyecto knockout\knockout\obj\Debug\Proyecto_knockout.Properties.Resources.resources
+C:\Users\Caceres\OneDrive\Escritorio\Proyecto knockout\knockout\obj\Debug\Proyecto_knockout.Resgistrarse.resources
+C:\Users\Caceres\OneDrive\Escritorio\Proyecto knockout\knockout\obj\Debug\Proyecto knockout.csproj.GenerateResource.cache
+C:\Users\Caceres\OneDrive\Escritorio\Proyecto knockout\knockout\obj\Debug\Proyecto knockout.csproj.CoreCompileInputs.cache
+C:\Users\Caceres\OneDrive\Escritorio\Proyecto knockout\knockout\obj\Debug\Proyecto knockout.exe
+C:\Users\Caceres\OneDrive\Escritorio\Proyecto knockout\knockout\obj\Debug\Proyecto knockout.pdb
+C:\Users\Caceres\OneDrive\Escritorio\Proyecto knockout\knockout\obj\Debug\Proyecto knockout.exe.config
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\bin\Debug\Proyecto knockout.exe.config
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\bin\Debug\Proyecto knockout.exe
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\bin\Debug\Proyecto knockout.pdb
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.csproj.AssemblyReference.cache
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Form1.resources
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Properties.Resources.resources
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Resgistrarse.resources
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.csproj.GenerateResource.cache
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.csproj.CoreCompileInputs.cache
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.exe
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.pdb
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Main.resources
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\bin\Debug\dje-NE\Proyecto knockout.resources.dll
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Main.dje-NE.resources
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\dje-NE\Proyecto knockout.resources.dll
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Backup.resources
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Quiz.resources
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Ranking.resources
+C:\Users\kevin\Source\Repos\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Information.resources
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\bin\Debug\Proyecto knockout.exe.config
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\bin\Debug\Proyecto knockout.exe
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\bin\Debug\Proyecto knockout.pdb
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\bin\Debug\dje-NE\Proyecto knockout.resources.dll
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.csproj.AssemblyReference.cache
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.exe.config
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Backup.resources
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Form1.resources
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Information.resources
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Main.resources
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Properties.Resources.resources
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Quiz.resources
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Ranking.resources
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Resgistrarse.resources
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Main.dje-NE.resources
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.csproj.GenerateResource.cache
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.csproj.CoreCompileInputs.cache
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\dje-NE\Proyecto knockout.resources.dll
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.exe
+C:\Users\Caceres\OneDrive\Escritorio\Repositorio\Knockout-1.0\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.pdb
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\bin\Debug\Proyecto knockout.exe.config
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\bin\Debug\Proyecto knockout.exe
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\bin\Debug\Proyecto knockout.pdb
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\bin\Debug\dje-NE\Proyecto knockout.resources.dll
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.csproj.AssemblyReference.cache
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Backup.resources
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Form1.resources
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Information.resources
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Main.resources
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Properties.Resources.resources
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Quiz.resources
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Ranking.resources
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Resgistrarse.resources
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Main.dje-NE.resources
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.csproj.GenerateResource.cache
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.csproj.CoreCompileInputs.cache
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\dje-NE\Proyecto knockout.resources.dll
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.exe
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto knockout.pdb
+C:\Users\kevin\source\repos\Knockout 2\Knockout-Proyect\nuevo\obj\Debug\Proyecto_knockout.Preguntas.resources
